@@ -6,7 +6,7 @@
   <a href="https://makerworld.com/en/models/3623808">Kumiko Desk Clock</a>
 </h1>
 
-A desk clock inspired by the traditional Japanese woodworking art of **Kumiko**, designed for Bambu Lab's Clock Components Kit.
+A desk clock inspired by the traditional Japanese woodworking art of **Kumiko**, designed for Bambu Lab's Clock Components Kit. Made for Hack Club's Phantom event.
 
 You can create your own completely custom pattern, or use my pre-designed pattern for a simpler and faster print.
 
